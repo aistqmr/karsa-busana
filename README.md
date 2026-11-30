@@ -9,7 +9,7 @@ Repositori ini dibuat untuk memenuhi tugas Ujian Tengah Semester (UTS) mata kuli
 ## Identitas Mahasiswa
 - **Nama**: Ai Siti Qomariah
 - **NPM**: 24552011276
-- **Kelas**: TIF RP 24 B CID
+- **Kelas**: TIF RP 24 CID B
 - **Tema**: Karsa Busana (Fashion & Busana Harian)
 
 ---
@@ -45,7 +45,7 @@ karsa-busana/
 * **Halaman Registrasi (`register.html`)**: Form pendaftaran akun baru dengan penyimpanan sementara menggunakan `localStorage`.
 * **Halaman Login (`login.html`)**: Validasi kredensial menggunakan percabangan JavaScript (`if`) dengan akun demo (`admin@karsabusana.id` / `karsa123`) maupun akun hasil registrasi.
 * **Halaman Menu Utama (`menu-utama.html`)**: Halaman utama pengguna setelah berhasil login beserta ringkasan informasi perusahaan dan tombol keluar.
-* **Footer**: Seluruh halaman memuat identitas `@Copyright by 24552011276_Ai Siti Qomariah_TIF RP 24 B CID`.
+* **Footer**: Seluruh halaman memuat identitas `@Copyright by 24552011276_Ai Siti Qomariah_TIF RP 24 CID B`.
 
 ### Cara Menjalankan Project 1
 
