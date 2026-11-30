@@ -21,6 +21,8 @@ karsa-busana/
 ├── project1-web/
 │   ├── js/
 │   │   └── data.js
+│   ├── css/
+│   │   └── style.css
 │   ├── index.html
 │   ├── detail.html
 │   ├── register.html
