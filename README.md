@@ -112,6 +112,16 @@ npm start
 
 ## Dokumentasi Tangkapan Layar (`screenshots/`)
 
+### Tampilan Web (`project1-web`)
+![Halaman Utama](screenshots/home.png)
+![Halaman Registrasi](screenshots/regist.png)
+![Halaman Login](screenshots/login.png)
+![Dashboar Admin](screenshots/dash_admin.png)
+
+### Pengujian API (`project2-api`)
+![Pengujian POST](screenshots/post.png)
+![Pengujian PUT](screenshots/put.png)
+![Pengujian DELETE](screenshots/delete.png)
 
 ---
 
