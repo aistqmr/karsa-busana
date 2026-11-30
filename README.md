@@ -112,12 +112,10 @@ npm start
 
 ## Dokumentasi Tangkapan Layar (`screenshots/`)
 
-*(Tambahkan tangkapan layar tampilan halaman web dan pengujian endpoint CRUD API di folder `screenshots/`)*
 
 ---
 
-@Copyright by 24552011276_Ai Siti Qomariah_TIF RP 24 B CID
+@Copyright by 24552011276_Ai Siti Qomariah_TIF RP 24 CID B
 
-```
 
 ---
