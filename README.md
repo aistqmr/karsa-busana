@@ -1,7 +1,6 @@
-```markdown
 # UTS Pemrograman Web 1 - Karsa Busana
 
-Repositori ini dibuat untuk memenuhi tugas Ujian Tengah Semester (UTS) mata kuliah *Pemrograman Web 1* yang terdiri dari dua proyek utama dalam satu repositori (`karsa-busana`):
+Repositori ini dibuat untuk memenuhi tugas Ujian Tengah Semester (UTS) mata kuliah **Pemrograman Web 1** yang terdiri dari dua proyek utama dalam satu repositori (`karsa-busana`):
 1. **Project 1 (`project1-web/`)**: Website Informasi Perusahaan **Karsa Busana** berbasis HTML5, CSS3, Bootstrap 5, dan JavaScript.
 2. **Project 2 (`project2-api/`)**: RESTful CRUD API sederhana menggunakan Node.js dan Express.
 
@@ -11,7 +10,7 @@ Repositori ini dibuat untuk memenuhi tugas Ujian Tengah Semester (UTS) mata kuli
 - **Nama**: Ai Siti Qomariah
 - **NPM**: 24552011276
 - **Kelas**: TIF RP 24 B CID
-- **Tema Perusahaan**: Karsa Busana (Fashion & Busana Harian)
+- **Tema**: Karsa Busana (Fashion & Busana Harian)
 
 ---
 
