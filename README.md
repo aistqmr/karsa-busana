@@ -32,7 +32,6 @@ karsa-busana/
 ├── screenshots/
 ├── .gitignore
 └── README.md
-
 ```
 
 ---
